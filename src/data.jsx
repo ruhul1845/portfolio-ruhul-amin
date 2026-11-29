@@ -1,9 +1,7 @@
 export const profile = {
   brand: 'Ruhul Amin',
   name: "Hi, I'm Ruhul Amin.",
-  roleLine: 'Full-Stack Developer & CS Undergrad @ ',
-  institution: 'University of Dhaka',
-  institutionUrl: 'https://www.du.ac.bd/',
+  roleLine: 'Full-Stack Developer',
   bioParagraphs: [
     'I build scalable, user-centric web applications and intelligent software systems. Currently a 4th-year Computer Science & Engineering undergraduate at the University of Dhaka, I specialize in full-stack architectures bridging modern React & Next.js interfaces with resilient Node.js, Express, FastAPI, PostgreSQL, and MongoDB backends.',
     'Beyond production web engineering, I conduct research in Machine Learning and Cybersecurity—exploring explainable models, network security, and data-driven healthcare and fintech applications.',
@@ -54,7 +52,7 @@ export const recentUpdates = [
     ],
   },
   {
-    date: '2025',
+    date: '2026',
     highlight: true,
     content: [
       { text: 'Built and launched ' },
@@ -249,6 +247,9 @@ export const skillGroups = [
       { name: 'NumPy', core: false },
       { name: 'TensorFlow', core: false },
       { name: 'Keras', core: false },
+      { name: 'LangChain', core: false },
+      { name: 'LoRA', core: false },
+      { name: 'QLoRA', core: false },
       { name: 'Matplotlib', core: false },
     ],
   },
@@ -259,6 +260,8 @@ export const skillGroups = [
       { name: 'Git', core: true },
       { name: 'GitHub', core: true },
       { name: 'Vercel', core: true },
+      { name: 'Docker', core: false },
+      { name: 'Kubernetes', core: false },
       { name: 'Postman', core: false },
     ],
   },

@@ -124,14 +124,6 @@ function HeroSection() {
           </h1>
           <p className="font-serif-display mt-3 text-xl font-semibold text-slate-700 sm:text-2xl">
             {profile.roleLine}
-            <a
-              href={profile.institutionUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="text-indigo-600 hover:underline"
-            >
-              {profile.institution}
-            </a>
           </p>
 
           <div className="mt-6 space-y-4 text-[15.5px] leading-7 text-slate-600">
