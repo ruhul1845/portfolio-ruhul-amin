@@ -24,6 +24,7 @@ import {
   timelineItems,
   skillGroups,
 } from './data.jsx'
+import { skillIcons } from './skillIcons.jsx'
 
 function Navbar() {
   const [open, setOpen] = useState(false)
@@ -112,7 +113,7 @@ function HeroSection() {
     { label: 'Research Square', href: profile.researchSquare, icon: <FaBookOpen className="text-slate-600" /> },
     { label: 'GitHub', href: profile.github, icon: <FaGithub className="text-slate-600" /> },
     { label: 'LinkedIn', href: profile.linkedin, icon: <FaLinkedin className="text-slate-600" /> },
-    { label: 'Resume / CV', href: profile.cvUrl, icon: <FaFilePdf className="text-slate-600" />, download: 'Ruhul_Amin_Resume.pdf' },
+    { label: 'View Resume', href: profile.cvUrl, icon: <FaFilePdf className="text-slate-600" />, target: '_blank' },
   ]
 
   return (
@@ -137,9 +138,8 @@ function HeroSection() {
               <a
                 key={item.label}
                 href={item.href}
-                target={item.href.startsWith('http') ? '_blank' : undefined}
-                rel={item.href.startsWith('http') ? 'noreferrer' : undefined}
-                download={item.download}
+                target={item.target || (item.href.startsWith('http') ? '_blank' : undefined)}
+                rel={item.target || item.href.startsWith('http') ? 'noreferrer' : undefined}
                 className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-xs font-medium text-slate-700 shadow-2xs transition hover:border-indigo-300 hover:bg-indigo-50/50 hover:text-indigo-700"
               >
                 {item.icon}
@@ -507,21 +507,24 @@ function ExperienceAndSkillsSection() {
                   </span>
                 </div>
                 <div className="mt-3.5 flex flex-wrap gap-2">
-                  {group.items.map((skill) => (
-                    <span
-                      key={skill.name}
-                      className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-medium transition ${
-                        skill.core
-                          ? 'border border-indigo-200 bg-indigo-50/70 text-indigo-700'
-                          : 'border border-slate-200/70 bg-slate-50 text-slate-700'
-                      }`}
-                    >
-                      {skill.core && (
-                        <span className="h-1.5 w-1.5 rounded-full bg-indigo-600" />
-                      )}
-                      {skill.name}
-                    </span>
-                  ))}
+                  {group.items.map((skill) => {
+                    const { Icon, color } = skillIcons[skill.name]
+                    return (
+                      <span
+                        key={skill.name}
+                        role="img"
+                        aria-label={skill.name}
+                        title={skill.name}
+                        className={`inline-flex h-12 w-12 items-center justify-center rounded-xl text-slate-700 transition hover:-translate-y-0.5 hover:shadow-sm ${
+                          skill.core
+                            ? 'border border-indigo-200 bg-indigo-50/70'
+                            : 'border border-slate-200/70 bg-slate-50'
+                        }`}
+                      >
+                        <Icon aria-hidden="true" className="h-6 w-6" style={{ color }} />
+                      </span>
+                    )
+                  })}
                 </div>
               </div>
             ))}
