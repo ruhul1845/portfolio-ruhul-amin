@@ -425,7 +425,7 @@ function ExperienceAndSkillsSection() {
     <section id="experience" className="border-t border-slate-100 py-16">
       <div className="mx-auto max-w-5xl px-6">
         <h2 className="font-serif-display section-underline text-2xl font-bold text-slate-900 sm:text-3xl">
-          Education &amp; Experience
+          Education
         </h2>
 
         <div className="mt-10 border-l-2 border-slate-200 pl-6 sm:ml-2">

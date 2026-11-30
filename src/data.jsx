@@ -171,20 +171,11 @@ export const timelineItems = [
       '4th Year Undergraduate Student. Coursework and research spanning Algorithms, Data Structures, Database Management Systems, Operating Systems, Software Engineering, Computer Networks, Cybersecurity, and Machine Learning.',
   },
   {
-    title: 'Full-Stack Software Engineering & Deployed Systems',
-    org: 'Independent & Academic Projects · Dhaka, Bangladesh',
-    period: '2023 – Present',
+    title: 'Higher Secondary Certificate (HSC)',
+    org: 'Rajuk Uttara Model College',
+    period: '2019 – 2021',
     active: false,
-    description:
-      'Architected and deployed full-stack web applications (Project Management SaaS, FixItNow, BloodLink, NexusBank, DriveFleet, UniConnect, SkillSphere) using React, Next.js, Node.js, Express, FastAPI, PostgreSQL, MongoDB, and Supabase.',
-  },
-  {
-    title: 'Research in Machine Learning & Applied Computing',
-    org: 'Research Square Preprint Author',
-    period: '2025 – 2026',
-    active: false,
-    description:
-      'Authored and published preprint (DOI: 10.21203/rs.3.rs-11812457/v1) focusing on data-driven modeling, evaluation pipelines, and applied computational problem solving.',
+    description: 'GPA: 5/5',
   },
 ]
 
